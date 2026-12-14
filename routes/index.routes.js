@@ -14,4 +14,8 @@ router.get('/aviso-de-privacidad', (req, res) => {
   res.render('aviso-de-privacidad', { title: 'Aviso de Privacidad' });
 });
 
+router.get('/aviso-de-privacidad/asociacion', (req, res) => {
+  res.render('aviso-de-privacidad-asociacion', { title: 'Aviso de Privacidad | Adax Digitales' });
+});
+
 export default router;
